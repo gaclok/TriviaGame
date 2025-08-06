@@ -1,0 +1,77 @@
+[
+    {
+        "pregunta": "¿Cuál es la capital de Venezuela?",
+        "opciones": ["Maracaibo", "Valencia", "Caracas", "Barquisimeto"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿Qué significa 'GUI' en programación?",
+        "opciones": ["Graphical User Interface", "General Utility Inspector", "Gaming User Input", "Geometric Unit Index"],
+        "correcta": 0
+    },
+    {
+        "pregunta": "¿Cuál es el río más largo del mundo?",
+        "opciones": ["Nilo", "Amazonas", "Yangtsé", "Misisipi"],
+        "correcta": 1
+    },
+    {
+        "pregunta": "¿Quién pintó la Mona Lisa?",
+        "opciones": ["Vincent van Gogh", "Pablo Picasso", "Miguel Ángel", "Leonardo da Vinci"],
+        "correcta": 3
+    },
+    {
+        "pregunta": "¿Cuál es el símbolo químico del oro?",
+        "opciones": ["Ag", "O", "Au", "H"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿En qué año llegó el hombre a la Luna por primera vez?",
+        "opciones": ["1969", "1972", "1965", "1980"],
+        "correcta": 0
+    },
+    {
+        "pregunta": "El Salto Ángel, la cascada más alta del mundo, se encuentra en el estado...",
+        "opciones": ["Amazonas", "Apure", "Mérida", "Bolívar"],
+        "correcta": 3
+    },
+    {
+        "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+        "opciones": ["Venus", "Marte", "Mercurio", "Tierra"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿Cuál es el plato más emblemático de la gastronomía venezolana?",
+        "opciones": ["Pabellón Criollo", "Cachapa", "Arepa", "Hallaca"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿Qué compañía tecnológica desarrolló el sistema operativo Android?",
+        "opciones": ["Apple", "Microsoft", "Google", "Samsung"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿Cuál es el océano más grande del mundo?",
+        "opciones": ["Atlántico", "Índico", "Ártico", "Pacífico"],
+        "correcta": 3
+    },
+    {
+        "pregunta": "¿En qué país se encuentra la Torre Eiffel?",
+        "opciones": ["Italia", "España", "Francia", "Inglaterra"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿El famoso Puente sobre el Lago de Maracaibo se encuentra en el estado...?",
+        "opciones": ["Falcón", "Carabobo", "Zulia", "Anzoátegui"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿Qué gas absorben las plantas de la atmósfera?",
+        "opciones": ["Oxígeno", "Nitrógeno", "Dióxido de Carbono", "Hidrógeno"],
+        "correcta": 2
+    },
+    {
+        "pregunta": "¿Cuál es el resultado de 10 + 5 * 2?",
+        "opciones": ["30", "20", "25", "17"],
+        "correcta": 1
+    }
+]

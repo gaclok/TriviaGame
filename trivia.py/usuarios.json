@@ -1,0 +1,14 @@
+{
+    "carlos": {
+        "contrasena": "12345",
+        "puntaje": 90
+    },
+    "dylan": {
+        "contrasena": "12345",
+        "puntaje": 70
+    },
+    "paoly": {
+        "contrasena": "12345",
+        "puntaje": 70
+    }
+}
